@@ -13,37 +13,37 @@
 class Solution {
 public:
     vector<int> rightSideView(TreeNode* root) {
-        queue<TreeNode*> qu;
+        queue<TreeNode*> que;
         vector<int> ans;
 
         if(root == NULL){
             return ans;
         }
 
-        qu.push(root);
-        qu.push(NULL);
+        que.push(root);
+        que.push(NULL);
 
-        while(!qu.empty()){
-            TreeNode* cur = qu.front();
-            qu.pop();
+        while(!que.empty()){
+            TreeNode* cur = que.front();
+            que.pop();
 
-            if(qu.front() == NULL && cur != NULL){
+            if(que.front() == NULL && cur != NULL){
                 ans.push_back(cur->val);
             }
 
             if(cur == NULL){
-                if(!qu.empty()){
-                    qu.push(NULL);
+                if(!que.empty()){
+                    que.push(NULL);
                 }
                 continue; 
             }
 
             if(cur->left){
-                qu.push(cur->left);
+                que.push(cur->left);
             }
 
             if(cur->right){
-                qu.push(cur->right);
+                que.push(cur->right);
             }
         }
 
