@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0085-maximal-rectangle](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [2132-stamping-the-grid](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2132-stamping-the-grid) |
 ## Math
 |  |
@@ -539,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0129-sum-root-to-leaf-numbers](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [3710-maximum-partition-factor](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3710-maximum-partition-factor) |
 ## Breadth-First Search
 |  |
@@ -557,12 +560,14 @@ A collection of LeetCode questions to ace the coding interview!
 | [0127-word-ladder](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [3710-maximum-partition-factor](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3710-maximum-partition-factor) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [3710-maximum-partition-factor](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3710-maximum-partition-factor) |
 ## Graph Theory
 |  |
