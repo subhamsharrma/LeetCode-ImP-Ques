@@ -1,7 +1,7 @@
 class Solution {
 private:
     // Explore all connected land cells using DFS.
-    void dfs(int r, int c, vector<vector<char>>& grid,
+    void DFSS(int r, int c, vector<vector<char>>& grid,
              vector<vector<int>>& vis) {
 
         vis[r][c] = 1;
@@ -23,7 +23,7 @@ private:
                 grid[nRow][nCol] == '1' &&
                 !vis[nRow][nCol]) {
 
-                dfs(nRow, nCol, grid, vis);
+                DFSS(nRow, nCol, grid, vis);
             }
         }
     }
@@ -46,7 +46,7 @@ public:
                     cnt++;
 
                     // Explore the entire connected island.
-                    dfs(i, j, grid, vis);
+                    DFSS(i, j, grid, vis);
                 }
             }
         }
