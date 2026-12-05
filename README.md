@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0203-remove-linked-list-elements](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0203-remove-linked-list-elements) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
 |  |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0044-wildcard-matching](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0060-permutation-sequence) |
+| [0203-remove-linked-list-elements](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0203-remove-linked-list-elements) |
 ## String
 |  |
 | ------- |
