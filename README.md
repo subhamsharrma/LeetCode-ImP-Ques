@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0172-factorial-trailing-zeroes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
 | [0371-sum-of-two-integers](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0371-sum-of-two-integers) |
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Memoization
@@ -712,4 +715,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0202-happy-number) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
