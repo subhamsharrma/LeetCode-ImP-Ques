@@ -1,15 +1,15 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        ListNode* node = nullptr;
+        ListNode* boat = nullptr;
 
         while (head != nullptr) {
             ListNode* temp = head->next;
-            head->next = node;
-            node = head;
+            head->next = boat;
+            boat = head;
             head = temp;
         }
 
-        return node;        
+        return boat;        
     }
 };
