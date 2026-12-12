@@ -1,10 +1,10 @@
 class TrieNode {
 public:
-    bool isWord;
+    bool BOOOLW;
     TrieNode* children[26];
     
     TrieNode() {
-        isWord = false;
+        BOOOLW = false;
         memset(children, 0, sizeof(children)); // Initialize all children to null
     }
 };
@@ -27,7 +27,7 @@ public:
             }
             node = node->children[index];
         }
-        node->isWord = true;
+        node->BOOOLW = true;
     }
     
     bool search(string word) {
@@ -39,7 +39,7 @@ public:
             }
             node = node->children[index];
         }
-        return node->isWord;
+        return node->BOOOLW;
     }
     
     bool startsWith(string prefix) {
