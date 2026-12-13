@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0198-house-robber](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
+| [0209-minimum-size-subarray-sum](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0907-koko-eating-bananas](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0907-koko-eating-bananas) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1646-kth-missing-positive-number](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1646-kth-missing-positive-number) |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0030-substring-with-concatenation-of-all-words](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0187-repeated-dna-sequences) |
+| [0209-minimum-size-subarray-sum](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0643-maximum-average-subarray-i) |
 ## Segment Tree
 |  |
@@ -452,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [2132-stamping-the-grid](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2132-stamping-the-grid) |
 | [3707-equal-score-substrings](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3707-equal-score-substrings) |
 | [3709-design-exam-scores-tracker](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3709-design-exam-scores-tracker) |
