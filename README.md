@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0130-surrounded-regions](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
 | [2132-stamping-the-grid](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2132-stamping-the-grid) |
 ## Math
 |  |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0205-isomorphic-strings](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
 | [0345-reverse-vowels-of-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0345-reverse-vowels-of-a-string) |
 | [1904-second-largest-digit-in-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1904-second-largest-digit-in-a-string) |
 | [2129-capitalize-the-title](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2129-capitalize-the-title) |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0014-longest-common-prefix](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -541,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0113-path-sum-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0131-palindrome-partitioning) |
+| [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
 ## String Matching
 |  |
 | ------- |
