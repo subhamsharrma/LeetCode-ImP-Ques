@@ -7,11 +7,11 @@ public:
 
 private:
     int getMax(vector<int>& nums, int start, int end) {
-        int prevRob = 0, maxRob = 0;
+        int prevRobs = 0, maxRob = 0;
 
         for (int i = start; i <= end; ++i) {
-            int temp = max(maxRob, prevRob + nums[i]);
-            prevRob = maxRob;
+            int temp = max(maxRob, prevRobs + nums[i]);
+            prevRobs = maxRob;
             maxRob = temp;
         }
 
