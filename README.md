@@ -398,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0208-implement-trie-prefix-tree](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0345-reverse-vowels-of-a-string) |
 | [1904-second-largest-digit-in-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1904-second-largest-digit-in-a-string) |
 | [2129-capitalize-the-title](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2129-capitalize-the-title) |
@@ -552,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -728,14 +730,17 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
 ## Hash Function
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0187-repeated-dna-sequences) |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -769,4 +774,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0207-course-schedule) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
