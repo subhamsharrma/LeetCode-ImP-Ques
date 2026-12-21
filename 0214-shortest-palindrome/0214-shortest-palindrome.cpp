@@ -9,15 +9,15 @@ private:
     int kmp(const string &txt, const string &patt) {
         string newString = patt + '#' + txt;
         vector<int> pi(newString.length(), 0);
-        int i = 1, k = 0;
+        int i = 1, ka = 0;
         while (i < newString.length()) {
-            if (newString[i] == newString[k]) {
-                k++;
-                pi[i] = k;
+            if (newString[i] == newString[ka]) {
+                ka++;
+                pi[i] = ka;
                 i++;
             } else {
-                if (k > 0) {
-                    k = pi[k - 1];
+                if (ka > 0) {
+                    ka = pi[ka - 1];
                 } else {
                     pi[i] = 0;
                     i++;
