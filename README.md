@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0215-kth-largest-element-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0179-largest-number](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [0645-set-mismatch](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Simulation
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0190-reverse-bits](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Dynamic Programming
 |  |
@@ -457,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Segment Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Merge Sort
 |  |
@@ -523,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [1046-last-stone-weight](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1046-last-stone-weight) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1354-construct-target-array-with-multiple-sums) |
@@ -792,4 +797,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0215-kth-largest-element-in-an-array) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
+## Ordered Set
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
