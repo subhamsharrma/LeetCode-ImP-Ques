@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0220-contains-duplicate-iii) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0215-kth-largest-element-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0220-contains-duplicate-iii) |
 | [0645-set-mismatch](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Simulation
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0187-repeated-dna-sequences](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0220-contains-duplicate-iii) |
 | [0643-maximum-average-subarray-i](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0643-maximum-average-subarray-i) |
 ## Segment Tree
 |  |
@@ -709,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0164-maximum-gap) |
+| [0220-contains-duplicate-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0220-contains-duplicate-iii) |
 ## Radix Sort
 |  |
 | ------- |
@@ -812,4 +816,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
