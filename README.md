@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0218-the-skyline-problem](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0220-contains-duplicate-iii) |
+| [0221-maximal-square](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0221-maximal-square) |
 | [0334-increasing-triplet-subsequence](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0334-increasing-triplet-subsequence) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0174-dungeon-game](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0212-word-search-ii) |
+| [0221-maximal-square](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0221-maximal-square) |
 | [2132-stamping-the-grid](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2132-stamping-the-grid) |
 ## Math
 |  |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0221-maximal-square) |
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Counting
