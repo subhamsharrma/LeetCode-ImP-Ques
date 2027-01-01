@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2132-stamping-the-grid](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2132-stamping-the-grid) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2271-rearrange-array-elements-by-sign) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3708-longest-fibonacci-subarray](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3708-longest-fibonacci-subarray) |
 | [3709-design-exam-scores-tracker](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3709-design-exam-scores-tracker) |
 | [3710-maximum-partition-factor](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3710-maximum-partition-factor) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1848-sum-of-unique-elements](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1848-sum-of-unique-elements) |
 | [1904-second-largest-digit-in-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/1904-second-largest-digit-in-a-string) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Two Pointers
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0345-reverse-vowels-of-a-string](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/0345-reverse-vowels-of-a-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2271-rearrange-array-elements-by-sign) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/subhamsharrma/LeetCode-ImP-Ques/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Sorting
 |  |
 | ------- |
